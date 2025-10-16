@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alquiler - AutoRent S.A.S.</title>
+    <link rel="stylesheet" href="stylo.css">
+</head>
+<body>
+    <header>
+        <img src="logo-carro.avif" alt="Logo AutoRent">
+        <h1>AutoRent S.A.S.</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="vehiculos.html">Vehículos</a></li>
+            <li><a href="alquiler.html" class="activo">Alquiler</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h2>Formulario de Alquiler</h2>
+        <p class="intro">Diligencia los siguientes datos para simular tu reserva. Nuestro equipo se comunicará contigo para confirmar la disponibilidad y el valor final del alquiler.</p>
+
+        <section class="formulario">
+            <h3>Datos del Cliente</h3>
+            <form action="#" method="post">
+                <div class="documento">
+                    <div>
+                        <label for="tipo-doc">Tipo de documento:</label>
+                        <select id="tipo-doc" name="tipo-doc" required>
+                            <option value="">Seleccione</option>
+                            <option value="cc">Cédula de ciudadanía</option>
+                            <option value="ce">Cédula de extranjería</option>
+                            <option value="ti">Tarjeta de identidad</option>
+                            <option value="pasaporte">Pasaporte</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="cedula">Número de documento:</label>
+                        <input type="number" id="cedula" name="cedula" required>
+                    </div>
+                </div>
+
+                <label for="nombre">Nombre completo:</label>
+                <input type="text" id="nombre" name="nombre" required>
+
+                <label for="telefono">Teléfono de contacto:</label>
+                <input type="tel" id="telefono" name="telefono" placeholder="Ejemplo: 3001234567" required>
+
+                <label for="correo">Correo electrónico:</label>
+                <input type="email" id="correo" name="correo" required>
+
+                <label for="vehiculo">Tipo de vehículo:</label>
+                <select id="vehiculo" name="vehiculo" required>
+                    <option value="">Seleccione un tipo</option>
+                    <option value="economico">Económico</option>
+                    <option value="sedan">Sedán</option>
+                    <option value="suv">SUV</option>
+                    <option value="pickup">Pickup</option>
+                    <option value="ejecutivo">Ejecutivo</option>
+                </select>
+
+                <div class="fechas">
+                    <div>
+                        <label for="fecha-inicio">Fecha de alquiler:</label>
+                        <input type="date" id="fecha-inicio" name="fecha-inicio" required>
+                    </div>
+                    <div>
+                        <label for="fecha-fin">Fecha de devolución:</label>
+                        <input type="date" id="fecha-fin" name="fecha-fin" required>
+                    </div>
+                </div>
+
+                <label for="comentarios">Comentarios o requerimientos adicionales:</label>
+                <textarea id="comentarios" name="comentarios" rows="4" placeholder="Ejemplo: Solicito silla para bebé o GPS..."></textarea>
+
+                <div class="aceptar">
+                    <input type="checkbox" id="terminos" name="terminos" required>
+                    <label for="terminos">Acepto los términos y condiciones del servicio de alquiler.</label>
+                </div>
+
+                <div class="botones">
+                    <button type="submit">Enviar Solicitud</button>
+                    <button type="reset">Limpiar</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        © 2025 AutoRent S.A.S. - Todos los derechos reservados
+    </footer>
+</body>
+</html>
